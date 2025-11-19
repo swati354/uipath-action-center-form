@@ -1,0 +1,66 @@
+{
+  "title": "Loan Application Review",
+  "description": "Schema for loan application review form in UiPath Action Center",
+  "type": "object",
+  "inputs": {
+    "applicantName": {
+      "type": "string",
+      "title": "Applicant Name",
+      "description": "Full name of the loan applicant",
+      "required": true
+    },
+    "loanAmount": {
+      "type": "number",
+      "title": "Loan Amount",
+      "description": "Requested loan amount in USD",
+      "minimum": 0,
+      "required": false
+    },
+    "creditScore": {
+      "type": "number",
+      "title": "Credit Score",
+      "description": "Applicant's credit score",
+      "minimum": 300,
+      "maximum": 850,
+      "required": false
+    }
+  },
+  "outputs": {
+    "riskFactor": {
+      "type": "integer",
+      "title": "Risk Factor",
+      "description": "Risk assessment score from 1 (low risk) to 10 (high risk)",
+      "minimum": 1,
+      "maximum": 10,
+      "required": true
+    },
+    "reviewerComments": {
+      "type": "string",
+      "title": "Reviewer Comments",
+      "description": "Comments and recommendations from the reviewer",
+      "required": false
+    }
+  },
+  "outcomes": [
+    {
+      "name": "Approve",
+      "label": "Approve Application",
+      "description": "Approve the loan application"
+    },
+    {
+      "name": "Reject",
+      "label": "Reject Application",
+      "description": "Reject the loan application"
+    }
+  ],
+  "ui": {
+    "theme": "modern",
+    "layout": "card",
+    "validation": {
+      "riskFactor": {
+        "required": true,
+        "message": "Risk factor is required to complete the review"
+      }
+    }
+  }
+}

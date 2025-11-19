@@ -1,0 +1,14 @@
+/* Legacy styles - now handled by Tailwind and shadcn/ui components */
+.form-container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+.form-section {
+  background-color: var(--bg-secondary);
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px var(--shadow), 0 10px 30px var(--shadow-md);
+  border: 1px solid var(--border-color);
+}
+/* These styles are now handled by shadcn/ui components */
