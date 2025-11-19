@@ -1,14 +1,12 @@
-import Form from './components/Form';
+import { LoanReviewForm } from './components/LoanReviewForm';
 import './App.css';
-
 function App() {
   return (
     <div className="app">
       <div className="container">
-        <Form />
+        <LoanReviewForm />
       </div>
     </div>
   );
 }
-
 export default App;

@@ -2,8 +2,30 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>UiPath Action Center Form</title>
+    <meta name="description" content="UiPath Action Center - Loan Application Review Form" />
+    <meta name="keywords" content="UiPath, Action Center, Loan Review, Automation" />
+    <meta name="author" content="UiPath" />
+    <title>UiPath Action Center - Loan Review</title>
+    <!-- Preload critical fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- UiPath Action Center integration script -->
+    <script>
+      // UiPath Action Center integration helpers
+      window.UiPathActionCenter = {
+        isEmbedded: function() {
+          return window.parent !== window;
+        },
+        postMessage: function(data) {
+          if (this.isEmbedded()) {
+            window.parent.postMessage(data, '*');
+          }
+        }
+      };
+    </script>
   </head>
   <body>
     <div id="root"></div>
